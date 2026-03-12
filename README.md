@@ -1,3 +1,4 @@
 # Azure-Devops-Terraform
 Terraform
-Create Virtual network using terraform
+vnet.tf-Create Virtual network using terraform
+virtual-machine.tf-Create Virtual machine using terraform
